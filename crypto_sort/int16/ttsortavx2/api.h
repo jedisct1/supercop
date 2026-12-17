@@ -1,0 +1,2 @@
+#define CRYPTO_BYTES 2
+#define CRYPTO_VERSION "0.1.0"

@@ -1,0 +1,5 @@
+ttsort v0.1.0 (https://github.com/sortforge/ttsort, https://sortforge.github.io/ttsort/)
+Constant-time SIMD sort with Lean 4 proofs and angr/Z3 binary verification.
+License: MIT OR Apache-2.0.
+Copyright protection: Level 0.
+Patent protection: Level 0.

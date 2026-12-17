@@ -1,3 +1,4 @@
+// 20261127 djb: insert .text as suggested by fil pizlo
 /**
  * @author Billy Brumley <billy.brumley at aalto dot fi>
  * @version 1.0
@@ -55,6 +56,8 @@ POW265I:	.quad 0x3be0000000000000, 0x3be0000000000000, 0x3be0000000000000, 0x3be
 POW287I:	.quad 0x3a80000000000000, 0x3a80000000000000, 0x3a80000000000000, 0x3a80000000000000
 POW2109I:	.quad 0x3920000000000000, 0x3920000000000000, 0x3920000000000000, 0x3920000000000000
 PMASK:		.quad 0x0FFFFFFC0FFFFFFF, 0x0FFFFFFC0FFFFFFC, 0x0FFFFFFC0FFFFFFF, 0x0FFFFFFC0FFFFFFC
+
+.text
 
 .macro MSTEP z0, z1, z2, z3, z4, z5, x0, x1, x2, x3, x4, x5, y0, t0, t1, t2
         vmulpd SCALE(%rip), \z5, \z5
